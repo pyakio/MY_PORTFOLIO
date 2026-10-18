@@ -360,19 +360,28 @@
       let lastError = null;
 
       // Tier 1: Relative Serverless Proxy (/api/leetcode)
-      // Works if hosted on Vercel, Netlify, or local Node server
-      try {
-        const proxyUrl = `/api/leetcode?username=${encodeURIComponent(username)}`;
-        const res = await fetchWithTimeout(proxyUrl, { headers: { 'Accept': 'application/json' } }, 8000);
-        if (res.ok) {
-          const json = await res.json();
-          const normalized = normalizeLeetCodeData(json, username, 'api_proxy');
-          setCachedProfile(username, normalized);
-          return { data: normalized, source: 'api_proxy', isStale: false };
+      // Works if hosted on Vercel, Netlify, or local Node server.
+      // NOTE: GitHub Pages (*.github.io) is pure static hosting and does not support serverless routes.
+      // Bypassing Tier 1 on GitHub Pages prevents network 404 errors and avoids 8-second request timeouts.
+      const isGitHubPages = typeof window !== 'undefined' &&
+                            window.location &&
+                            window.location.hostname &&
+                            window.location.hostname.endsWith('github.io');
+
+      if (!isGitHubPages) {
+        try {
+          const proxyUrl = `/api/leetcode?username=${encodeURIComponent(username)}`;
+          const res = await fetchWithTimeout(proxyUrl, { headers: { 'Accept': 'application/json' } }, 6000);
+          if (res.ok) {
+            const json = await res.json();
+            const normalized = normalizeLeetCodeData(json, username, 'api_proxy');
+            setCachedProfile(username, normalized);
+            return { data: normalized, source: 'api_proxy', isStale: false };
+          }
+        } catch (err) {
+          lastError = err;
+          // Proceed to next tier
         }
-      } catch (err) {
-        lastError = err;
-        // Proceed to next tier
       }
 
       // Tier 2: Public Proxy 1 (faisalshohag Vercel API)
