@@ -19,13 +19,13 @@
   <meta property="og:url" content="https://abhaysingh.me/">
   <meta property="og:title" content="Abhay Narayan Singh | Full-Stack Developer">
   <meta property="og:description" content="Full-stack developer building practical web applications, AI-powered products, and developer tools.">
-  <meta property="og:image" content="https://abhaysingh.me/assets/images/pfp.png">
+  <meta property="og:image" content="https://abhaysingh.me/assets/images/prof.jpg">
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Abhay Narayan Singh | Full-Stack Developer">
   <meta name="twitter:description" content="Full-stack developer building practical web applications, AI-powered products, and developer tools.">
-  <meta name="twitter:image" content="https://abhaysingh.me/assets/images/pfp.png">
+  <meta name="twitter:image" content="https://abhaysingh.me/assets/images/prof.jpg">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
@@ -97,7 +97,7 @@
         <div class="hero-banner" aria-hidden="true"></div>
         <div class="hero-body">
           <div class="avatar-wrap">
-            <img src="assets/images/pfp.png" alt="Abhay Narayan Singh" width="108" height="108" decoding="async" class="avatar-img">
+            <img src="assets/images/prof.jpg" alt="Abhay Narayan Singh" width="108" height="108" decoding="async" class="avatar-img">
           </div>
           
           <div class="name-row">
@@ -583,7 +583,7 @@
             <!-- Area A — Profile Identity -->
             <div class="lc-col lc-col-identity">
               <div class="lc-identity-profile" id="lcProfileBar">
-                <img id="lcAvatar" src="assets/images/pfp.png" alt="LeetCode profile avatar" class="lc-avatar" width="46" height="46" loading="lazy">
+                <img id="lcAvatar" src="assets/images/prof.jpg" alt="LeetCode profile avatar" class="lc-avatar" width="46" height="46" loading="lazy">
                 <div class="lc-user-info">
                   <span class="lc-user-name" id="lcRealName">Abhay Singh</span>
                   <span class="lc-user-handle" id="lcUsername">@abhaysingh79</span>
@@ -832,43 +832,52 @@
       </div>
     </section>
 
-    <!-- CONTACT SECTION -->
+    <!-- CONTACT SECTION (FULL-BACKGROUND PIXEL-ART ANIMATED WORKSPACE) -->
     <section id="contact" class="section-block" aria-labelledby="contact-title">
       <div class="contact-card">
-        <div class="eyebrow center-eyebrow">GET IN TOUCH</div>
-        <h2 id="contact-title">Let's Connect</h2>
-        <p>I'm open to software engineering opportunities, internships, and collaborative projects. Whether you have a question or an idea, feel free to reach out directly.</p>
+        <!-- Background Animated Pixel-Art GIF -->
+        <img class="contact-bg-artwork" src="assets/images/connect.gif" alt="" aria-hidden="true" width="1440" height="810" loading="lazy" decoding="async">
         
-        <div class="contact-actions">
-          <a href="mailto:kmrsingh116@gmail.com" class="btn primary-btn btn-lg">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-            Say Hello via Email
-          </a>
-          <button type="button" class="btn ghost-btn btn-lg" id="copyEmailBtn" aria-label="Copy email address to clipboard">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-            <span id="copyEmailText">Copy Email</span>
-          </button>
-        </div>
+        <!-- Gradient Overlay for Legibility & Theme Integration -->
+        <div class="contact-backdrop-overlay" aria-hidden="true"></div>
 
-        <div class="email-line">kmrsingh116@gmail.com</div>
+        <!-- Overlaid Contact Content -->
+        <div class="contact-overlay-content">
+          <div class="eyebrow">GET IN TOUCH</div>
+          <h2 id="contact-title">Let's Connect</h2>
+          <p class="contact-lead">I'm open to software engineering opportunities, internships, and collaborative projects. Whether you have a question or an idea, feel free to reach out directly.</p>
+          
+          <div class="contact-actions">
+            <a href="mailto:kmrsingh116@gmail.com" class="btn primary-btn btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              Say Hello via Email
+            </a>
+            <button type="button" class="btn ghost-btn btn-lg" id="copyEmailBtn" aria-label="Copy email address to clipboard">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              <span id="copyEmailText">Copy Email</span>
+            </button>
+          </div>
 
-        <div class="icon-row" aria-label="Direct profile links">
-          <a href="https://github.com/pyakio" target="_blank" rel="noopener" aria-label="GitHub profile">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/abhay-narayan-singh-4b4b55303/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-          </a>
-          <a href="https://leetcode.com/u/abhaysingh79/" target="_blank" rel="noopener" aria-label="LeetCode profile">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.17 5.79a1.374 1.374 0 0 0-.416.977c.004.37.152.723.416.977l4.35 4.35a1.374 1.374 0 0 0 1.944 0l1.353-1.353a.35.35 0 0 0 0-.495l-3.359-3.359a.35.35 0 0 1 0-.495l3.359-3.359a.35.35 0 0 0 0-.495L13.483.438zm-6.1 12.016a1.374 1.374 0 0 0-.961.438L1.07 17.805a1.374 1.374 0 0 0 0 1.944l4.35 4.35a1.374 1.374 0 0 0 1.944 0l6.353-6.353a1.374 1.374 0 0 0 0-1.944l-4.35-4.35a1.374 1.374 0 0 0-.984-.436z"/></svg>
-          </a>
-          <!-- Instagram & X placeholders for future update -->
-          <a href="" class="social-icon-placeholder" id="contactInstagramIcon" style="display:none;" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          </a>
-          <a href="" class="social-icon-placeholder" id="contactXIcon" style="display:none;" target="_blank" rel="noopener" aria-label="X (Twitter)">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </a>
+          <div class="email-line">kmrsingh116@gmail.com</div>
+
+          <div class="icon-row" aria-label="Direct profile links">
+            <a href="https://github.com/pyakio" target="_blank" rel="noopener" aria-label="GitHub profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/abhay-narayan-singh-4b4b55303/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="https://leetcode.com/u/abhaysingh79/" target="_blank" rel="noopener" aria-label="LeetCode profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.17 5.79a1.374 1.374 0 0 0-.416.977c.004.37.152.723.416.977l4.35 4.35a1.374 1.374 0 0 0 1.944 0l1.353-1.353a.35.35 0 0 0 0-.495l-3.359-3.359a.35.35 0 0 1 0-.495l3.359-3.359a.35.35 0 0 0 0-.495L13.483.438zm-6.1 12.016a1.374 1.374 0 0 0-.961.438L1.07 17.805a1.374 1.374 0 0 0 0 1.944l4.35 4.35a1.374 1.374 0 0 0 1.944 0l6.353-6.353a1.374 1.374 0 0 0 0-1.944l-4.35-4.35a1.374 1.374 0 0 0-.984-.436z"/></svg>
+            </a>
+            <!-- Instagram & X placeholders for future update -->
+            <a href="" class="social-icon-placeholder" id="contactInstagramIcon" style="display:none;" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="" class="social-icon-placeholder" id="contactXIcon" style="display:none;" target="_blank" rel="noopener" aria-label="X (Twitter)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
         </div>
       </div>
     </section>
